@@ -150,7 +150,7 @@ export const gym: GymConfig = {
     title: "Shield's Fitness Club, Basavanagudi | Gym in Gandhi Bazaar, Bengaluru",
     description: "Gym in Basavanagudi above KFC, Vani Vilas Road, Gandhi Bazaar. Strength floor, Zumba, Power Yoga, Pilates and more. Rated 4.7 on Google (367 reviews). Open 6 AM–10 PM. Call +91 90193 42121.",
     url: 'https://sheilds-fitness-club.vercel.app/',
-    ogImage: 'https://sheilds-fitness-club.vercel.app/og.jpg',
+    ogImage: 'https://sheilds-fitness-club.vercel.app/og-shields.jpg',
     keywords: ['gym in Basavanagudi', 'gym Gandhi Bazaar', 'Zumba Basavanagudi', 'fitness centre Bengaluru 560004'],
   },
   brand: {
