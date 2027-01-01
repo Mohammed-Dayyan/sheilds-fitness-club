@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "shields", "runtimeExecutable": "bash", "runtimeArgs": ["-c", "export PATH=$HOME/.nvm/versions/node/v22.24.0/bin:$PATH && npm run dev -- --port 5180 --strictPort"], "port": 5180 }
+  ]
+}

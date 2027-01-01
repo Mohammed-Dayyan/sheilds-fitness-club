@@ -1,0 +1,38 @@
+@import "tailwindcss";
+@import "./theme/theme.css";
+
+@layer base {
+  html { color-scheme: dark; -webkit-tap-highlight-color: transparent; scroll-padding-top: 72px; }
+  body { @apply bg-base text-ink font-sans antialiased; overflow-x: clip; font-size: 16px; line-height: 1.55; }
+  * { min-width: 0; }
+  img { max-width: 100%; }
+  :focus-visible { outline: 2px solid var(--color-steel); outline-offset: 2px; }
+  input, select, textarea { font-size: 16px; }
+  ::selection { background: var(--color-crest); color: #fff; }
+}
+
+@layer components {
+  /* Poster headline: Anton, upright caps */
+  .display { font-family: var(--font-display); font-weight: 400; text-transform: uppercase; line-height: 0.9; letter-spacing: 0.005em; }
+  /* Scoreboard numbers: Archivo at condensed width, heavy, tabular */
+  .num { font-family: var(--font-sans); font-weight: 800; font-stretch: 72%; font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
+  /* Tracked caps label, always with letter-spacing */
+  .label { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.16em; }
+  /* Shield-point cut at the bottom of a band */
+  .point-b { clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--shield-point)), 50% 100%, 0 calc(100% - var(--shield-point))); }
+  /* Shield silhouette for framed photos */
+  .shield { clip-path: polygon(0 0, 100% 0, 100% 62%, 50% 100%, 0 62%); }
+  .neon { color: #FFE3E5; text-shadow: var(--neon); }
+  .band { padding-inline: max(5vw, 16px); }
+  .wrap { max-width: 1240px; margin-inline: auto; }
+  /* very subtle brushed-steel texture for the hero (allowed only if subtle) */
+  .steel-tex { background-image: repeating-linear-gradient(90deg, rgba(255,255,255,.018) 0 1px, transparent 1px 3px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+
+@keyframes slidein { from { transform: translateY(-8px); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes slideup { from { transform: translateY(16px); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes flicker { 0%, 100% { opacity: 1; } 92% { opacity: 1; } 93% { opacity: .55; } 94% { opacity: 1; } 96% { opacity: .7; } 97% { opacity: 1; } }

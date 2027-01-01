@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+# Pitch demo. At go-live: allow /, disallow /admin and /member, add a sitemap.

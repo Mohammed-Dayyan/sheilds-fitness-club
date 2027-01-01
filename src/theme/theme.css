@@ -1,0 +1,45 @@
+/*
+ * THEME: Shield's Fitness Club, "Armoury / Crest".
+ * The one file to swap for the next gym: colours, fonts, radii and the signature shape.
+ * Components only use the semantic token names below (base, panel, raised, line, ink, mute,
+ * crest, steel, go, warn, ember). Charts and the poster canvas read the same variables at runtime.
+ */
+@import "@fontsource/anton/400.css";
+@import "@fontsource-variable/archivo/wdth.css";
+
+@theme {
+  /* surfaces: warm black, like the gym's dark walls */
+  --color-base: #0A0909;      /* page background */
+  --color-panel: #131111;     /* raised panels, sidebar */
+  --color-raised: #1D1A19;    /* inputs, hover */
+  --color-line: #2E2A28;      /* hairlines */
+  /* text */
+  --color-ink: #F4F1EB;       /* bone white */
+  --color-mute: #A69F98;      /* secondary text, 7:1 on base */
+  /* brand: the crest red. Buttons use crest (white text 4.9:1); red TEXT on dark uses crest-hi. */
+  --color-crest: #D21C2A;
+  --color-crest-hi: #FF5560;
+  --color-crest-deep: #96121C;
+  /* data / focus / links: cool steel, like the plates and the sword blades */
+  --color-steel: #C4CBD5;
+  --color-steel-deep: #5E6773;
+  /* the orange wood of their benches. Used sparingly (kids camp, warm highlights) */
+  --color-ember: #E0843A;
+  /* status only */
+  --color-go: #3CCB7F;
+  --color-warn: #F2B544;
+
+  --font-display: "Anton", "Impact", "Arial Narrow", sans-serif;
+  --font-sans: "Archivo Variable", "Archivo", ui-sans-serif, system-ui, sans-serif;
+
+  --radius-plate: 2px;  /* controls */
+  --radius-panel: 4px;  /* panels */
+
+  --ease-snap: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/* Signature shape: the point of the shield. Used on section edges, the hero photo and the offer badge. */
+:root {
+  --shield-point: 44px;
+  --neon: 0 0 6px rgba(255, 60, 72, 0.85), 0 0 22px rgba(255, 40, 55, 0.55), 0 0 48px rgba(255, 30, 45, 0.35);
+}
