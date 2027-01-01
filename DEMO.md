@@ -54,7 +54,7 @@ npm run build   # typecheck + build + pre-render homepage HTML
 ```bash
 npx vercel --prod
 ```
-`vercel.json` sets the build, routes `/admin` and `/member` to an empty shell, and adds security headers (CSP, HSTS, no framing). After deploy, update `seo.url` / `seo.ogImage` in the config if the domain differs from `shields-fitness-club.vercel.app`.
+`vercel.json` sets the build, routes `/admin` and `/member` to an empty shell, and adds security headers (CSP, HSTS, no framing). After deploy, update `seo.url` / `seo.ogImage` in the config if the domain differs from `sheilds-fitness-club.vercel.app`.
 
 **The demo is `noindex` on purpose** (meta tag, `X-Robots-Tag`, `robots.txt`) so a site for a real business we don't represent yet doesn't appear on Google. That's why Lighthouse SEO shows 66. At go-live remove all three and add a sitemap; everything else in the SEO audit passes.
 

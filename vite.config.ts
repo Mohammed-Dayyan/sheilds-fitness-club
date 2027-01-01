@@ -49,6 +49,8 @@ function gymSeo(): Plugin {
     <meta property="og:description" content="${esc(gym.seo.description)}" />
     <meta property="og:url" content="${gym.seo.url}" />
     <meta property="og:image" content="${gym.seo.ogImage}" />
+    <meta property="og:image:secure_url" content="${gym.seo.ogImage}" />
+    <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="${esc(gym.name)}, ${esc(gym.area)}" />
